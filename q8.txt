@@ -1,0 +1,26 @@
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.*;
+class Main {
+    public static void main(String args[] ) throws Exception {
+           //BufferedReader
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        int n = Integer.parseInt(br.readLine().trim());  // Trim to remove extra spaces
+        
+        // Read and process each row
+        for(int i = 0; i < n; i++) {
+            String[] elements = br.readLine().trim().split("\\s+");  // Trim and split by any whitespace
+            
+            // Print elements with 1 added to each
+            for(int j = 0; j < n; j++) {
+                int num = Integer.parseInt(elements[j]);
+                System.out.print((num + 1));
+                if(j < n - 1) {
+                    System.out.print(" ");  // Print space between elements
+                }
+            }
+            System.out.println();  // New line after each row
+        }  // Writing output to STDOUT
+    }
+}

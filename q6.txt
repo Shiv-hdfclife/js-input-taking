@@ -1,0 +1,17 @@
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.*;
+class Main {
+    public static void main(String args[] ) throws Exception {
+               //BufferedReader
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        int t = Integer.parseInt(br.readLine());  // Reading number of test cases
+        
+        for(int i = 0; i < t; i++) {
+            String sentence = br.readLine();  // Reading each sentence
+            System.out.println(sentence);     // Printing the sentence
+        }   // Writing output to STDOUT
+    }
+}
+

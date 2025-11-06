@@ -1,0 +1,27 @@
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.*;
+class Main {
+    public static void main(String args[] ) throws Exception {
+         //BufferedReader
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        int t = Integer.parseInt(br.readLine());  // Reading number of test cases
+        
+        for(int i = 0; i < t; i++) {
+            int n = Integer.parseInt(br.readLine());  // Reading size of array
+            String[] elements = br.readLine().split(" ");  // Reading array elements
+            
+            // Print elements with 1 added to each
+            for(int j = 0; j < n; j++) {
+                int num = Integer.parseInt(elements[j]);
+                System.out.print((num + 1));
+                if(j < n - 1) {
+                    System.out.print(" ");  // Print space between elements
+                }
+            }
+            System.out.println();  // New line after each test case
+        }   // Writing output to STDOUT
+    }
+}
+

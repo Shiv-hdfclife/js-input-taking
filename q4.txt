@@ -1,0 +1,20 @@
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.*;
+class Main {
+    public static void main(String args[] ) throws Exception {
+                // BufferedReader for input
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+
+        // Read the size of the string (not really used here)
+        int n = Integer.parseInt(br.readLine());
+
+        // Read the string itself
+        String str = br.readLine();
+
+        // Print the string
+        System.out.println(str);    // Writing output to STDOUT
+    }
+}
+

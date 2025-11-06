@@ -1,0 +1,22 @@
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.util.*;
+class Main {
+    public static void main(String args[] ) throws Exception {
+        //BufferedReader
+         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        
+        // Read the entire line of input
+        String input = br.readLine();
+        
+        // Split the input by spaces
+        String[] numbers = input.split(" ");
+        
+        // Loop through each number, convert to int, add 1, and print
+        for (String num : numbers) {
+            int n = Integer.parseInt(num);
+            System.out.println(n + 1);   // Writing output to STDOUT
+    }
+    }
+}
